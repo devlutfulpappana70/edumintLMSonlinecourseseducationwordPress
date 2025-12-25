@@ -1,0 +1,21 @@
+body {
+  direction: rtl;
+}
+
+[dir="rtl"] .slick-slide {
+  float: left;
+}
+.slick-slider .slick-track,
+.slick-slider .slick-list {
+  direction: ltr;
+}
+
+.owl-carousel {
+  direction: ltr;
+}
+
+.owl-carousel .owl-nav,
+.owl-carousel .owl-dots,
+.owl-carousel .owl-item {
+  direction: rtl;
+}
